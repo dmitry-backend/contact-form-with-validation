@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Contact Form Validation</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+
+    <main>
+      <div class="form-box">
+        <h2>Contact Us</h2>
+        <form id="contactForm" novalidate>
+          <label for="name" class="sr-only">Your Name</label>
+          <input type="text" id="name" placeholder="Your Name" required>
+          <span class="error" id="nameError"></span>
+          
+          <label for="email" class="sr-only">Your Email</label>
+          <input type="email" id="email" placeholder="Your Email" required>
+          <span class="error" id="emailError"></span>
+          
+          <label for="message" class="sr-only">Your Message</label>
+          <textarea id="message" placeholder="Your Message" rows="3" cols="30" required></textarea>
+          <span class="error" id="messageError"></span>
+          
+          <button type="submit">Submit</button>
+        </form>
+        <p id="successMsg"></p>
+      </div>
+    </main>
+
+  </body>
+</html>
